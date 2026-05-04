@@ -12,19 +12,8 @@
   padding: 0;
 }
 
-html {
-  font-family: var(--font-sans);
-  font-size: 16px;
-  scroll-behavior: smooth;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
 body {
-  background-color: var(--color-bg);
-  color: var(--color-text);
   min-height: 100vh;
-  line-height: 1.6;
 }
 
 #root {
